@@ -49,6 +49,39 @@ li {
   font-size: 1.15rem;
 }
 
+.store-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 24px -12px 0;
+}
+
+.store-badge {
+  display: inline-flex;
+  border-radius: 8px;
+}
+
+.store-badge--app-store {
+  padding: 12px;
+}
+
+.store-badge img {
+  display: block;
+  width: auto;
+  height: 48px;
+}
+
+/* Google's artwork includes clear space; match the visible badge height to Apple's. */
+.store-badge--google-play img {
+  height: 72px;
+}
+
+.store-badge:focus-visible {
+  outline: 2px solid #b5472d;
+  outline-offset: 2px;
+}
+
 nav {
   display: flex;
   flex-wrap: wrap;
